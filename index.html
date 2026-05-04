@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Um presente especial</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!--
+    SITE ROMÂNTICO EDITÁVEL
+    Troque os textos marcados com [COLOQUE...] pelos nomes reais.
+    Arquivos:
+    - index.html: estrutura do site
+    - style.css: visual do site
+    - script.js: animações e interações
+  -->
+
+  <div class="background-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <div id="particles" class="particles" aria-hidden="true"></div>
+
+  <!-- TELA INICIAL -->
+  <header class="hero" id="inicio">
+    <nav class="topbar">
+      <a href="#inicio" class="brand">
+        <span class="brand-mark">♡</span>
+        <span>Presente Digital</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#carta">Carta</a>
+        <a href="#amo">O que amo</a>
+        <a href="#timeline">Momentos</a>
+        <a href="#galeria">Fotos</a>
+        <a href="#surpresas">Surpresas</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow reveal">Um presente feito com carinho</p>
+      <h1 class="reveal">
+        Para <span>[COLOQUE O NOME DELA AQUI]</span>,<br />
+        alguém que deixou meus dias mais bonitos.
+      </h1>
+      <p class="hero-text reveal">
+        Algumas pessoas chegam de mansinho, mas ficam de um jeito que muda tudo.
+        Esse cantinho foi feito para guardar um pouco do que eu sinto por você.
+      </p>
+
+      <div class="hero-actions reveal">
+        <button class="btn btn-primary" id="openGift">Abrir meu presente</button>
+        <a class="btn btn-ghost" href="#carta">Ler a carta</a>
+      </div>
+    </section>
+
+    <div class="gift-card reveal" aria-label="Cartão decorativo">
+      <div class="gift-ribbon"></div>
+      <div class="gift-heart">♥</div>
+      <p>feito para você</p>
+    </div>
+  </header>
+
+  <main id="mainContent" class="main-content hidden-content">
+    <!-- MENSAGEM PRINCIPAL -->
+    <section class="section letter-section" id="carta">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Minha mensagem</p>
+        <h2>Uma carta para você</h2>
+      </div>
+
+      <article class="letter-card reveal">
+        <div class="letter-top">
+          <span>Para: [COLOQUE O NOME DELA AQUI]</span>
+          <span>De: [COLOQUE SEU NOME AQUI]</span>
+        </div>
+
+        <p>
+          Eu queria conseguir transformar tudo o que sinto em palavras perfeitas,
+          mas talvez a parte mais bonita disso seja justamente não caber em uma frase só.
+        </p>
+        <p>
+          Gosto do seu jeito, da sua presença, da calma que você traz e até da saudade
+          que fica quando você não está por perto. Você tem um brilho que não precisa
+          fazer esforço para aparecer, e eu admiro isso em você.
+        </p>
+        <p>
+          Esse site é simples perto do que você significa, mas foi feito com cuidado.
+          Cada detalhe aqui é uma forma de dizer que eu gosto de te ter na minha vida,
+          que eu reparo nas pequenas coisas, e que tenho vontade de te ver feliz.
+        </p>
+        <p>
+          Não quero exagerar nas palavras, só quero ser sincero: você é especial para mim.
+          E se depender de mim, quero continuar cuidando, respeitando, admirando e fazendo
+          o possível para ser alguém que soma na sua vida.
+        </p>
+
+        <p class="signature">Com carinho,<br />[COLOQUE SEU NOME AQUI]</p>
+      </article>
+    </section>
+
+    <!-- COISAS QUE EU AMO -->
+    <section class="section" id="amo">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Pequenos detalhes</p>
+        <h2>Coisas que eu amo em você</h2>
+        <p>
+          Porque existem detalhes seus que fazem qualquer dia parecer melhor.
+        </p>
+      </div>
+
+      <div class="love-grid">
+        <article class="love-card reveal">
+          <span>01</span>
+          <h3>Seu sorriso</h3>
+          <p>Tem um jeito leve de deixar tudo mais bonito.</p>
+        </article>
+
+        <article class="love-card reveal">
+          <span>02</span>
+          <h3>Seu jeito</h3>
+          <p>Esse seu jeito único que fica na cabeça e no coração.</p>
+        </article>
+
+        <article class="love-card reveal">
+          <span>03</span>
+          <h3>Sua presença</h3>
+          <p>Quando você está por perto, tudo parece mais tranquilo.</p>
+        </article>
+
+        <article class="love-card reveal">
+          <span>04</span>
+          <h3>Sua voz</h3>
+          <p>É daqueles detalhes simples que eu gosto sem precisar explicar.</p>
+        </article>
+
+        <article class="love-card reveal">
+          <span>05</span>
+          <h3>Seu carinho</h3>
+          <p>Porque quando vem de você, qualquer gesto vira algo especial.</p>
+        </article>
+
+        <article class="love-card reveal">
+          <span>06</span>
+          <h3>Seu olhar</h3>
+          <p>Tem coisas que seu olhar diz antes mesmo de qualquer palavra.</p>
+        </article>
+
+        <article class="love-card reveal">
+          <span>07</span>
+          <h3>Sua personalidade</h3>
+          <p>Você tem um brilho próprio, daqueles que não dá para copiar.</p>
+        </article>
+
+        <article class="love-card reveal">
+          <span>08</span>
+          <h3>Seu coração</h3>
+          <p>O jeito como você sente as coisas faz você ser ainda mais linda por dentro.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- LINHA DO TEMPO -->
+    <section class="section timeline-section" id="timeline">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Nossa história</p>
+        <h2>Linha do tempo do nosso amor</h2>
+        <p>
+          Edite os textos abaixo com os momentos reais de vocês.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span>Capítulo 01</span>
+            <h3>O dia em que te conheci</h3>
+            <p>Escreva aqui como esse momento aconteceu e o que você sentiu.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span>Capítulo 02</span>
+            <h3>Nossa primeira conversa</h3>
+            <p>Coloque aqui algum detalhe especial daquela conversa.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span>Capítulo 03</span>
+            <h3>Um momento que nunca vou esquecer</h3>
+            <p>Troque por uma lembrança que marcou vocês dois.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span>Capítulo 04</span>
+            <h3>Quando percebi que você era especial</h3>
+            <p>Conte quando você percebeu que ela era diferente para você.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section" id="galeria">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Memórias</p>
+        <h2>Galeria de fotos</h2>
+        <p>
+          Troque os blocos por fotos de vocês quando quiser.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <!--
+          PARA COLOCAR FOTO REAL:
+          Troque o conteúdo da div .photo-placeholder por:
+          <img src="fotos/sua-foto.jpg" alt="Descrição da foto">
+          E edite o atributo data-caption com a legenda.
+        -->
+        <button class="photo-card reveal" data-caption="Uma lembrança bonita que merece ficar guardada.">
+          <div class="photo-placeholder">
+            <span>+</span>
+            <p>Adicionar foto</p>
+          </div>
+        </button>
+
+        <button class="photo-card reveal" data-caption="Esse momento combina com saudade boa.">
+          <div class="photo-placeholder">
+            <span>+</span>
+            <p>Adicionar foto</p>
+          </div>
+        </button>
+
+        <button class="photo-card reveal" data-caption="Uma foto, um sorriso e uma lembrança especial.">
+          <div class="photo-placeholder">
+            <span>+</span>
+            <p>Adicionar foto</p>
+          </div>
+        </button>
+
+        <button class="photo-card reveal" data-caption="Certas memórias merecem ser revividas com carinho.">
+          <div class="photo-placeholder">
+            <span>+</span>
+            <p>Adicionar foto</p>
+          </div>
+        </button>
+
+        <button class="photo-card reveal" data-caption="Aqui vai uma das minhas lembranças favoritas.">
+          <div class="photo-placeholder">
+            <span>+</span>
+            <p>Adicionar foto</p>
+          </div>
+        </button>
+
+        <button class="photo-card reveal" data-caption="Um pedacinho da nossa história.">
+          <div class="photo-placeholder">
+            <span>+</span>
+            <p>Adicionar foto</p>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- CONTADOR -->
+    <section class="section counter-section" id="contador">
+      <div class="counter-card reveal">
+        <div>
+          <p class="eyebrow">Desde a nossa data especial</p>
+          <h2>Contador especial</h2>
+          <p>
+            Aqui aparece o tempo desde uma data que você escolher.
+            No arquivo <strong>script.js</strong>, altere a variável <strong>specialDate</strong>.
+          </p>
+        </div>
+
+        <div class="counter-grid" id="counterGrid" aria-label="Contador de tempo">
+          <div>
+            <strong id="days">0</strong>
+            <span>dias</span>
+          </div>
+          <div>
+            <strong id="hours">0</strong>
+            <span>horas</span>
+          </div>
+          <div>
+            <strong id="minutes">0</strong>
+            <span>minutos</span>
+          </div>
+          <div>
+            <strong id="seconds">0</strong>
+            <span>segundos</span>
+          </div>
+        </div>
+
+        <p class="date-note">Data especial: [COLOQUE A DATA AQUI]</p>
+      </div>
+    </section>
+
+    <!-- SEÇÃO INTERATIVA -->
+    <section class="section surprise-section" id="surpresas">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Interativo</p>
+        <h2>Pequenas surpresas</h2>
+        <p>Clique nos botões e descubra mensagens especiais.</p>
+      </div>
+
+      <div class="surprise-panel reveal">
+        <div class="surprise-buttons">
+          <button class="surprise-btn" data-message="Uma coisa que talvez eu não fale o suficiente: eu gosto muito de ver você feliz.">
+            Clique aqui se você quer saber uma coisa...
+          </button>
+
+          <button class="surprise-btn" data-message="Você tem um jeito raro de tornar momentos simples em lembranças bonitas.">
+            Uma verdade sobre você
+          </button>
+
+          <button class="surprise-btn" data-message="Se esse site fosse um abraço em forma de página, ele teria exatamente essa intenção.">
+            Mensagem escondida
+          </button>
+
+          <button class="surprise-btn" data-message="Eu não quero ser só alguém que diz coisas bonitas. Quero ser alguém que demonstra com atitudes.">
+            Promessa simples
+          </button>
+        </div>
+
+        <div class="message-box" id="messageBox">
+          <span>♡</span>
+          <p>Escolha uma surpresa para abrir.</p>
+        </div>
+      </div>
+
+      <div class="mini-quiz reveal">
+        <h3>Quiz rápido</h3>
+        <p>Qual é a resposta certa?</p>
+
+        <div class="quiz-question">
+          <strong>Quem deixou meus dias mais especiais?</strong>
+          <div class="quiz-options">
+            <button class="quiz-option" data-correct="false">O acaso</button>
+            <button class="quiz-option" data-correct="true">Você</button>
+            <button class="quiz-option" data-correct="false">A sorte</button>
+          </div>
+          <p id="quizResult" class="quiz-result"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="section final-section" id="final">
+      <div class="final-card reveal">
+        <p class="eyebrow">Última mensagem</p>
+        <h2>Você é meu presente.</h2>
+        <p>
+          No fim, eu só queria que você soubesse uma coisa: ter você na minha vida
+          é uma daquelas partes bonitas que eu quero cuidar com calma, respeito e carinho.
+        </p>
+
+        <button class="btn btn-primary" id="finalButton">Eu te amo</button>
+
+        <div class="final-message" id="finalMessage">
+          <span>♥</span>
+          <p>
+            [COLOQUE O NOME DELA AQUI], obrigado por ser essa pessoa tão especial.
+            Esse presente é só um pedacinho do carinho que tenho por você.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DA GALERIA -->
+  <div class="modal" id="photoModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Foto da galeria">
+      <button class="modal-close" data-close-modal aria-label="Fechar">×</button>
+      <div class="modal-photo" id="modalPhoto">
+        <span>♡</span>
+      </div>
+      <p id="modalCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
